@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-primary: #c0c1ff;
+    --color-primary-container: #8083ff;
+    --color-on-primary-container: #0d0096;
+    --color-secondary: #bec6e0;
+    --color-tertiary: #ffb783;
+    --color-background: #101415;
+    --color-surface: #101415;
+    --color-surface-container: #1d2022;
+    --color-surface-container-low: #191c1e;
+    --color-surface-container-highest: #323537;
+    --color-on-surface: #e0e3e5;
+    --color-on-surface-variant: #c7c4d7;
+    --color-outline-variant: #464554;
+  }
+
+  body {
+    background-color: #101415;
+    color: #e0e3e5;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.font-display {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+.font-body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.glass-panel {
+  background: rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(70, 69, 84, 0.3);
+}
+
+.glass-card {
+  background: rgba(29, 32, 34, 0.6);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(70, 69, 84, 0.3);
+}
+
+.glass-nav {
+  background: rgba(29, 32, 34, 0.75);
+  backdrop-filter: blur(20px);
+  border-top: 1px solid rgba(70, 69, 84, 0.2);
+}
+
+.ambient-glow {
+  box-shadow: 0 0 50px -10px rgba(192, 193, 255, 0.15);
+}
+
+.premium-glow {
+  box-shadow: 0 0 40px -10px rgba(192, 193, 255, 0.2);
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.auth-input {
+  border-bottom: 2px solid #464554;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.auth-input:focus {
+  border-bottom-color: #c0c1ff;
+  outline: none;
+}
+
+.btn-press:active {
+  transform: scale(0.96);
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-8px) rotate(1deg); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+

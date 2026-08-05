@@ -1,0 +1,479 @@
+{
+  "users": [
+    {
+      "_id": "prxmrx37mmsbqr8ja",
+      "name": "Luxe Admin",
+      "email": "admin@luxemobile.com",
+      "password": "$2b$10$kqUtnm8tH1N1sUgaFPCkUuxTiD9WkB60l3nTQwh.MCHwJCj0kApoW",
+      "role": "admin",
+      "createdAt": "2026-08-02T11:53:04.246Z",
+      "avatar": "/uploads/kldkb0dhrmseci4k8.jpg"
+    },
+    {
+      "_id": "3d8ltadkymsbqr8jb",
+      "name": "Customer Demo",
+      "email": "user@luxemobile.com",
+      "password": "$2b$10$wtSk.VWSTRBx2q4BAO6eROLWkBXaAlEdqoxPIItDHrIo/ytH9svv.",
+      "role": "user",
+      "createdAt": "2026-08-02T11:53:04.247Z"
+    },
+    {
+      "_id": "hxvezg7tomsc025uk",
+      "name": "Abdurelman",
+      "email": "john.demo@gmail.com",
+      "role": "user",
+      "avatar": "https://ui-avatars.com/api/?name=John%20Demo&background=c0c1ff&color=1000a9&size=128",
+      "googleId": null,
+      "createdAt": "2026-08-02T16:13:30.524Z"
+    }
+  ],
+  "products": [
+    {
+      "_id": "y2umhtapbmsdihw6l",
+      "slug": "iphone17-pro-max",
+      "name": "iphone17 pro max",
+      "brand": "apple",
+      "category": "smartphones",
+      "condition": "new",
+      "price": 450000,
+      "description": "condition 10/10\n512\nall okay \nall orignal",
+      "location": "sabzazar",
+      "keywords": [
+        "5G"
+      ],
+      "seller": {
+        "name": "Abdul Rehman",
+        "phone": "+923091875679"
+      },
+      "status": "available",
+      "images": [
+        "/uploads/ub0foikremsdihrql.webp"
+      ],
+      "image": "/uploads/ub0foikremsdihrql.webp",
+      "createdAt": "2026-08-03T17:37:23.757Z"
+    },
+    {
+      "_id": "k2xw2isptmsecparh",
+      "slug": "ac",
+      "name": "AC",
+      "brand": "Eniro",
+      "category": "accessories",
+      "condition": "used-like-new",
+      "price": 1500000,
+      "description": "this is new AC and i want to upgrade my ac so thats way i am selling this AC",
+      "location": "lahore babu sabu",
+      "keywords": [],
+      "seller": {
+        "name": "ahmed",
+        "phone": "03091875679"
+      },
+      "status": "available",
+      "images": [
+        "/uploads/dfk0n2xoamsecp630.webp"
+      ],
+      "image": "/uploads/dfk0n2xoamsecp630.webp",
+      "createdAt": "2026-08-04T07:42:57.726Z"
+    }
+  ],
+  "carts": [],
+  "orders": [],
+  "messages": [
+    {
+      "_id": "r2uh4879emsdold9c",
+      "from": {
+        "_id": "prxmrx37mmsbqr8ja",
+        "name": "Luxe Admin",
+        "email": "admin@luxemobile.com",
+        "role": "admin"
+      },
+      "to": "3d8ltadkymsbqr8jb",
+      "subject": "Re: Interested in: iphone17 pro max",
+      "message": "g",
+      "productId": "y2umhtapbmsdihw6l",
+      "productName": "iphone17 pro max",
+      "read": true,
+      "createdAt": "2026-08-03T20:28:03.552Z"
+    },
+    {
+      "_id": "twowz1cl7msdoly55",
+      "from": {
+        "_id": "prxmrx37mmsbqr8ja",
+        "name": "Luxe Admin",
+        "email": "admin@luxemobile.com",
+        "role": "admin"
+      },
+      "to": "3d8ltadkymsbqr8jb",
+      "subject": "Re: General enquiry",
+      "message": "ap ko ki",
+      "productId": null,
+      "productName": null,
+      "read": true,
+      "createdAt": "2026-08-03T20:28:30.617Z"
+    },
+    {
+      "_id": "ngepgk5dgmse9u5jv",
+      "from": {
+        "_id": "3d8ltadkymsbqr8jb",
+        "name": "Customer Demo",
+        "email": "user@luxemobile.com",
+        "role": "user"
+      },
+      "to": "admin",
+      "subject": "Interested in: iphone17 pro max",
+      "message": "hello",
+      "productId": "y2umhtapbmsdihw6l",
+      "productName": "iphone17 pro max",
+      "read": true,
+      "createdAt": "2026-08-04T06:22:45.403Z"
+    },
+    {
+      "_id": "gn5fhq1i2mse9uhbo",
+      "from": {
+        "_id": "prxmrx37mmsbqr8ja",
+        "name": "Luxe Admin",
+        "email": "admin@luxemobile.com",
+        "role": "admin"
+      },
+      "to": "3d8ltadkymsbqr8jb",
+      "subject": "Re: Interested in: iphone17 pro max",
+      "message": "g kia howa",
+      "productId": "y2umhtapbmsdihw6l",
+      "productName": "iphone17 pro max",
+      "read": false,
+      "createdAt": "2026-08-04T06:23:00.660Z"
+    },
+    {
+      "_id": "maht38ynemse9ut7l",
+      "from": {
+        "_id": "3d8ltadkymsbqr8jb",
+        "name": "Customer Demo",
+        "email": "user@luxemobile.com",
+        "role": "user"
+      },
+      "to": "admin",
+      "subject": "Interested in: iphone17 pro max",
+      "message": "kuch nhi phone chahiye",
+      "productId": "y2umhtapbmsdihw6l",
+      "productName": "iphone17 pro max",
+      "read": true,
+      "createdAt": "2026-08-04T06:23:16.065Z"
+    },
+    {
+      "_id": "lia6ofyjkmse9v4wz",
+      "from": {
+        "_id": "prxmrx37mmsbqr8ja",
+        "name": "Luxe Admin",
+        "email": "admin@luxemobile.com",
+        "role": "admin"
+      },
+      "to": "3d8ltadkymsbqr8jb",
+      "subject": "Re: Interested in: iphone17 pro max",
+      "message": "to lelo",
+      "productId": "y2umhtapbmsdihw6l",
+      "productName": "iphone17 pro max",
+      "read": false,
+      "createdAt": "2026-08-04T06:23:31.235Z"
+    },
+    {
+      "_id": "s3smd18wumsea7cce",
+      "from": {
+        "_id": "hxvezg7tomsc025uk",
+        "name": "John Demo",
+        "email": "john.demo@gmail.com",
+        "role": "user"
+      },
+      "to": "admin",
+      "subject": "Interested in: iphone17 pro max",
+      "message": "hello",
+      "productId": "y2umhtapbmsdihw6l",
+      "productName": "iphone17 pro max",
+      "read": true,
+      "createdAt": "2026-08-04T06:33:00.734Z"
+    },
+    {
+      "_id": "u09gmpd8umsea80m9",
+      "from": {
+        "_id": "prxmrx37mmsbqr8ja",
+        "name": "Luxe Admin",
+        "email": "admin@luxemobile.com",
+        "role": "admin"
+      },
+      "to": "hxvezg7tomsc025uk",
+      "subject": "Re: Interested in: iphone17 pro max",
+      "message": "g sir can you buy any thing",
+      "productId": "y2umhtapbmsdihw6l",
+      "productName": "iphone17 pro max",
+      "read": true,
+      "createdAt": "2026-08-04T06:33:32.193Z"
+    },
+    {
+      "_id": "2v2oo7h9vmsea8fnu",
+      "from": {
+        "_id": "hxvezg7tomsc025uk",
+        "name": "John Demo",
+        "email": "john.demo@gmail.com",
+        "role": "user"
+      },
+      "to": "admin",
+      "subject": "Interested in: iphone17 pro max",
+      "message": "g i want to buy this phone what price final",
+      "productId": "y2umhtapbmsdihw6l",
+      "productName": "iphone17 pro max",
+      "read": true,
+      "createdAt": "2026-08-04T06:33:51.690Z"
+    },
+    {
+      "_id": "ut7fpanuumsebj6f5",
+      "from": {
+        "_id": "hxvezg7tomsc025uk",
+        "name": "Abdurelman",
+        "email": "john.demo@gmail.com",
+        "role": "user"
+      },
+      "to": "admin",
+      "subject": "Interested in: iphone17 pro max",
+      "message": "hello",
+      "productId": "y2umhtapbmsdihw6l",
+      "productName": "iphone17 pro max",
+      "read": true,
+      "createdAt": "2026-08-04T07:10:12.545Z"
+    },
+    {
+      "_id": "5lvs9mj4jmsebr514",
+      "from": {
+        "_id": "3d8ltadkymsbqr8jb",
+        "name": "Customer Demo",
+        "email": "user@luxemobile.com",
+        "role": "user"
+      },
+      "to": "admin",
+      "subject": "New message",
+      "message": "avatar test message",
+      "productId": null,
+      "productName": null,
+      "read": true,
+      "createdAt": "2026-08-04T07:16:23.992Z"
+    },
+    {
+      "_id": "3wf7ih7unmsec1gf9",
+      "from": {
+        "_id": "hxvezg7tomsc025uk",
+        "name": "Abdurelman",
+        "email": "john.demo@gmail.com",
+        "avatar": "/uploads/lvl5j2xapmsec0pjk.jpg",
+        "role": "user"
+      },
+      "to": "admin",
+      "subject": "Interested in: iphone17 pro max",
+      "message": "...",
+      "productId": "y2umhtapbmsdihw6l",
+      "productName": "iphone17 pro max",
+      "read": true,
+      "createdAt": "2026-08-04T07:24:25.317Z"
+    },
+    {
+      "_id": "8trxg0lu5msecjcxz",
+      "from": {
+        "_id": "hxvezg7tomsc025uk",
+        "name": "Abdurelman",
+        "email": "john.demo@gmail.com",
+        "avatar": "/uploads/lvl5j2xapmsec0pjk.jpg",
+        "role": "user"
+      },
+      "to": "admin",
+      "subject": "Interested in: iphone17 pro max",
+      "message": "this is availible",
+      "productId": "y2umhtapbmsdihw6l",
+      "productName": "iphone17 pro max",
+      "read": true,
+      "createdAt": "2026-08-04T07:38:20.615Z"
+    },
+    {
+      "_id": "frgkg0u5hmseck39p",
+      "from": {
+        "_id": "prxmrx37mmsbqr8ja",
+        "name": "Luxe Admin",
+        "email": "admin@luxemobile.com",
+        "avatar": "/uploads/kldkb0dhrmseci4k8.jpg",
+        "role": "admin"
+      },
+      "to": "hxvezg7tomsc025uk",
+      "subject": "Re: Interested in: iphone17 pro max",
+      "message": "yes this is avaible",
+      "productId": "y2umhtapbmsdihw6l",
+      "productName": "iphone17 pro max",
+      "read": true,
+      "createdAt": "2026-08-04T07:38:54.733Z"
+    },
+    {
+      "_id": "luk772s3amsecqbmx",
+      "from": {
+        "_id": "hxvezg7tomsc025uk",
+        "name": "Abdurelman",
+        "email": "john.demo@gmail.com",
+        "avatar": "/uploads/lvl5j2xapmsec0pjk.jpg",
+        "role": "user"
+      },
+      "to": "admin",
+      "subject": "Interested in: AC",
+      "message": "this is availible",
+      "productId": "k2xw2isptmsecparh",
+      "productName": "AC",
+      "read": true,
+      "createdAt": "2026-08-04T07:43:45.513Z"
+    },
+    {
+      "_id": "e1745juwdmsecqt9s",
+      "from": {
+        "_id": "prxmrx37mmsbqr8ja",
+        "name": "Luxe Admin",
+        "email": "admin@luxemobile.com",
+        "avatar": "/uploads/kldkb0dhrmseci4k8.jpg",
+        "role": "admin"
+      },
+      "to": "hxvezg7tomsc025uk",
+      "subject": "Re: Interested in: AC",
+      "message": "g sir can you buy",
+      "productId": "k2xw2isptmsecparh",
+      "productName": "AC",
+      "read": true,
+      "createdAt": "2026-08-04T07:44:08.368Z"
+    },
+    {
+      "_id": "hm1tbat3kmsed3na4",
+      "from": {
+        "_id": "hxvezg7tomsc025uk",
+        "name": "Abdurelman",
+        "email": "john.demo@gmail.com",
+        "avatar": "/uploads/lvl5j2xapmsec0pjk.jpg",
+        "role": "user"
+      },
+      "to": "admin",
+      "subject": "Interested in: iphone17 pro max",
+      "message": "hello",
+      "productId": "y2umhtapbmsdihw6l",
+      "productName": "iphone17 pro max",
+      "read": true,
+      "createdAt": "2026-08-04T07:54:07.132Z"
+    },
+    {
+      "_id": "gssz8x6p5msee0pkv",
+      "from": {
+        "_id": "hxvezg7tomsc025uk",
+        "name": "Abdurelman",
+        "email": "john.demo@gmail.com",
+        "avatar": "/uploads/wbzd0snaemsedzxf1.jpg",
+        "role": "user"
+      },
+      "to": "admin",
+      "subject": "Interested in: AC",
+      "message": "hello",
+      "productId": "k2xw2isptmsecparh",
+      "productName": "AC",
+      "read": true,
+      "createdAt": "2026-08-04T08:19:49.759Z"
+    },
+    {
+      "_id": "h3rlv8j3zmsee158s",
+      "from": {
+        "_id": "prxmrx37mmsbqr8ja",
+        "name": "Luxe Admin",
+        "email": "admin@luxemobile.com",
+        "avatar": "/uploads/kldkb0dhrmseci4k8.jpg",
+        "role": "admin"
+      },
+      "to": "hxvezg7tomsc025uk",
+      "subject": "Re: Interested in: AC",
+      "message": "yes",
+      "productId": "k2xw2isptmsecparh",
+      "productName": "AC",
+      "read": true,
+      "createdAt": "2026-08-04T08:20:10.060Z"
+    },
+    {
+      "_id": "g2y4ynax1mseeadha",
+      "from": {
+        "_id": "hxvezg7tomsc025uk",
+        "name": "Abdurelman",
+        "email": "john.demo@gmail.com",
+        "avatar": "/uploads/wbzd0snaemsedzxf1.jpg",
+        "role": "user"
+      },
+      "to": "admin",
+      "subject": "Interested in: iphone17 pro max",
+      "message": "bhai ye kitne ka ha",
+      "productId": "y2umhtapbmsdihw6l",
+      "productName": "iphone17 pro max",
+      "read": true,
+      "createdAt": "2026-08-04T08:27:20.638Z"
+    },
+    {
+      "_id": "ait4kepo7mseeauyj",
+      "from": {
+        "_id": "prxmrx37mmsbqr8ja",
+        "name": "Luxe Admin",
+        "email": "admin@luxemobile.com",
+        "avatar": "/uploads/kldkb0dhrmseci4k8.jpg",
+        "role": "admin"
+      },
+      "to": "hxvezg7tomsc025uk",
+      "subject": "Re: Interested in: iphone17 pro max",
+      "message": "g bhai ye kitne ka ha",
+      "productId": "y2umhtapbmsdihw6l",
+      "productName": "iphone17 pro max",
+      "read": true,
+      "createdAt": "2026-08-04T08:27:43.291Z"
+    },
+    {
+      "_id": "9xf8cqszcmsefqq88",
+      "from": {
+        "_id": "hxvezg7tomsc025uk",
+        "name": "Abdurelman",
+        "email": "john.demo@gmail.com",
+        "avatar": "/uploads/wbzd0snaemsedzxf1.jpg",
+        "role": "user"
+      },
+      "to": "admin",
+      "subject": "Interested in: iphone17 pro max",
+      "message": "sir g is ka kia seen ha",
+      "productId": "y2umhtapbmsdihw6l",
+      "productName": "iphone17 pro max",
+      "read": true,
+      "createdAt": "2026-08-04T09:08:03.272Z"
+    },
+    {
+      "_id": "5uadew1wbmsefrtbw",
+      "from": {
+        "_id": "prxmrx37mmsbqr8ja",
+        "name": "Luxe Admin",
+        "email": "admin@luxemobile.com",
+        "avatar": "/uploads/kldkb0dhrmseci4k8.jpg",
+        "role": "admin"
+      },
+      "to": "hxvezg7tomsc025uk",
+      "subject": "Re: Interested in: iphone17 pro max",
+      "message": "150000 ha",
+      "productId": "y2umhtapbmsdihw6l",
+      "productName": "iphone17 pro max",
+      "read": true,
+      "createdAt": "2026-08-04T09:08:53.948Z"
+    },
+    {
+      "_id": "relk5zc6tmsekp9wz",
+      "from": {
+        "_id": "hxvezg7tomsc025uk",
+        "name": "Abdurelman",
+        "email": "john.demo@gmail.com",
+        "avatar": "https://ui-avatars.com/api/?name=John%20Demo&background=c0c1ff&color=1000a9&size=128",
+        "role": "user"
+      },
+      "to": "admin",
+      "subject": "General enquiry",
+      "message": "hllllllllllos",
+      "productId": null,
+      "productName": null,
+      "read": true,
+      "createdAt": "2026-08-04T11:26:53.555Z"
+    }
+  ]
+}

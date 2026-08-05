@@ -1,0 +1,6 @@
+{
+  "name": "LuxeMobile",
+  "description": "A premium mobile device store featuring high-end smartphones, accessories, 3D product previews, interactive filters, and secure login.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
